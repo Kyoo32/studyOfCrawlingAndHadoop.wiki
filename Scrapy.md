@@ -3,3 +3,5 @@
 <br /><br />
 * [core api](http://doc.scrapy.org/en/latest/topics/api.html#topics-api-crawler)
 * [spiders](http://doc.scrapy.org/en/latest/topics/spiders.html#crawlspider-example)
+<br /><br />
+* [deprecated HtmlXpath](http://stackoverflow.com/questions/12254740/scrapy-htmlxpathselector)
